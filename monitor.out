@@ -1,0 +1,6 @@
+-bash: */15: No such file or directory
+-bash: */15: No such file or directory
+*/15: No such file or directory
+/home/sanju/linux-env/logs/app.log: 6 errors, 0 warnings -> CRITICAL
+/home/sanju/linux-env/logs/bad.log: 6 errors, 0 warnings -> CRITICAL
+/home/sanju/linux-env/logs/ok.log: 0 errors, 6 warnings

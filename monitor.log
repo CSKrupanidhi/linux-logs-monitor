@@ -1,0 +1,6 @@
+2026-12-16 19:11:42 CRITICAL ./logs/app.log
+2026-12-16 19:11:42 CRITICAL ./logs/bad.log
+2026-12-16 19:12:36 CRITICAL ./logs/app.log
+2026-12-16 19:12:36 CRITICAL ./logs/bad.log
+2026-12-16 19:45:01 CRITICAL /home/sanju/linux-env/logs/app.log
+2026-12-16 19:45:01 CRITICAL /home/sanju/linux-env/logs/bad.log
