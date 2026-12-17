@@ -1,7 +1,7 @@
 #!/bin/bash
 
 DIR="$1"
-MONITOR_LOG="/home/sanju/linux-env/monitor.log"
+MONITOR_LOG="{MONITOR_LOG:-./monitor.log}"
 
 if [ -z "$DIR" ] || [ ! -d "$DIR" ]; then
  echo "usage: $0 <log-directory>"
